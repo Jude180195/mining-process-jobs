@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Example Mining Corp (Greenhouse)",
+    "type": "greenhouse",
+    "board_token": "example-token",
+    "region_default": "Global"
+  },
+  {
+    "name": "Example Engineering Firm (Lever)",
+    "type": "lever",
+    "site": "example-site",
+    "region_default": "Global"
+  }
+]

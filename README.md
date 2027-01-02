@@ -1,6 +1,6 @@
 # Process Engineering, Metallurgy & Mining Jobs
 
-Auto-updated daily. **Last updated:** 2027-01-01 06:55 UTC | **Open roles:** 0
+Auto-updated daily. **Last updated:** 2027-01-02 06:37 UTC | **Open roles:** 0
 
 Excludes generic software/IT roles. Fork this repo and edit `companies.json` to customize for your field.
 
